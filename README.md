@@ -76,6 +76,10 @@ Through this project, I practiced:
 * textContent.
 * Updating HTML elements using JavaScript.
 
+## 📸 Preview
+
+![Passenger Counter Preview](preview.png.png)
+
 👨‍💻 Author
 
 Hany Mohamed Ebeda
